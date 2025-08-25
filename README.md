@@ -20,7 +20,7 @@ A full-featured CRUD (Create, Read, Update, Delete) web application built with N
 This project provided hands-on experience with:
 
 RESTful API design with Express routing.
-HTTP methods (GET, POST, PUT, DELETE).
-Server-side rendering with EJS templates.
+**HTTP methods** (GET, POST, PUT, DELETE).
+**Server-side** rendering with EJS templates.
 Form data handling.
 Method override for HTTP verbs.
